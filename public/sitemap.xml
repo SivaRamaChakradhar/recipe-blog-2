@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:3000/</loc></url>
+  <url><loc>http://localhost:3000/blog</loc></url>
+  <url><loc>http://localhost:3000/blog/2</loc></url>
+  <url><loc>http://localhost:3000/posts/content-performance-metrics</loc></url>
+  <url><loc>http://localhost:3000/posts/content-strategy</loc></url>
+  <url><loc>http://localhost:3000/posts/dark-mode-design</loc></url>
+  <url><loc>http://localhost:3000/posts/image-optimization-guide</loc></url>
+  <url><loc>http://localhost:3000/posts/mdx-code-recipes</loc></url>
+  <url><loc>http://localhost:3000/posts/mdx-components-in-practice</loc></url>
+  <url><loc>http://localhost:3000/posts/nextjs-production-readiness</loc></url>
+  <url><loc>http://localhost:3000/posts/pagination-patterns</loc></url>
+  <url><loc>http://localhost:3000/posts/rss-and-sitemaps</loc></url>
+  <url><loc>http://localhost:3000/posts/seo-metadata-playbook</loc></url>
+  <url><loc>http://localhost:3000/posts/ssg-speed-secrets</loc></url>
+  <url><loc>http://localhost:3000/posts/structured-layouts</loc></url>
+  <url><loc>http://localhost:3000/posts/welcome-to-the-kitchen</loc></url>
+</urlset>

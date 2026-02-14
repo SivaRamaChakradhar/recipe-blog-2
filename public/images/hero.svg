@@ -1,0 +1,7 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F172A"/>
+  <circle cx="300" cy="315" r="180" fill="#6366F1"/>
+  <circle cx="700" cy="220" r="140" fill="#22D3EE"/>
+  <circle cx="850" cy="410" r="120" fill="#F97316"/>
+  <text x="80" y="560" fill="#F8FAFC" font-size="64" font-family="Arial, Helvetica, sans-serif">Recipe Blog</text>
+</svg>

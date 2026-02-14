@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Recipe Blog</title>
+  <link>http://localhost:3000</link>
+  <description>Fresh recipes and web development insights.</description>
+  <item>
+    <title><![CDATA[Content Performance Metrics]]></title>
+    <link>http://localhost:3000/posts/content-performance-metrics</link>
+    <description><![CDATA[Track the metrics that matter for content-driven experiences.]]></description>
+    <pubDate>Wed, 28 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/content-performance-metrics</guid>
+  </item>
+  <item>
+    <title><![CDATA[Next.js Production Readiness]]></title>
+    <link>http://localhost:3000/posts/nextjs-production-readiness</link>
+    <description><![CDATA[Ship a predictable Next.js blog with Docker and CI-ready scripts.]]></description>
+    <pubDate>Mon, 26 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/nextjs-production-readiness</guid>
+  </item>
+  <item>
+    <title><![CDATA[Structured Layouts]]></title>
+    <link>http://localhost:3000/posts/structured-layouts</link>
+    <description><![CDATA[Use layout components to keep the experience consistent.]]></description>
+    <pubDate>Sat, 24 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/structured-layouts</guid>
+  </item>
+  <item>
+    <title><![CDATA[RSS and Sitemaps]]></title>
+    <link>http://localhost:3000/posts/rss-and-sitemaps</link>
+    <description><![CDATA[Automate discovery with build-time RSS and sitemap generation.]]></description>
+    <pubDate>Thu, 22 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/rss-and-sitemaps</guid>
+  </item>
+  <item>
+    <title><![CDATA[Content Strategy for Busy Teams]]></title>
+    <link>http://localhost:3000/posts/content-strategy</link>
+    <description><![CDATA[Plan, publish, and iterate with a repeatable workflow.]]></description>
+    <pubDate>Tue, 20 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/content-strategy</guid>
+  </item>
+  <item>
+    <title><![CDATA[MDX Code Recipes]]></title>
+    <link>http://localhost:3000/posts/mdx-code-recipes</link>
+    <description><![CDATA[Highlight code blocks cleanly with MDX and rehype plugins.]]></description>
+    <pubDate>Sun, 18 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/mdx-code-recipes</guid>
+  </item>
+  <item>
+    <title><![CDATA[Pagination Patterns]]></title>
+    <link>http://localhost:3000/posts/pagination-patterns</link>
+    <description><![CDATA[Handle large archives with clean, static pagination.]]></description>
+    <pubDate>Fri, 16 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/pagination-patterns</guid>
+  </item>
+  <item>
+    <title><![CDATA[Designing for Dark Mode]]></title>
+    <link>http://localhost:3000/posts/dark-mode-design</link>
+    <description><![CDATA[Build accessible themes with clear contrast and a smooth toggle.]]></description>
+    <pubDate>Wed, 14 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/dark-mode-design</guid>
+  </item>
+  <item>
+    <title><![CDATA[Image Optimization Guide]]></title>
+    <link>http://localhost:3000/posts/image-optimization-guide</link>
+    <description><![CDATA[Serve crisp visuals with Next.js image optimization.]]></description>
+    <pubDate>Mon, 12 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/image-optimization-guide</guid>
+  </item>
+  <item>
+    <title><![CDATA[SEO Metadata Playbook]]></title>
+    <link>http://localhost:3000/posts/seo-metadata-playbook</link>
+    <description><![CDATA[Craft titles, descriptions, and social previews that stand out.]]></description>
+    <pubDate>Sat, 10 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/seo-metadata-playbook</guid>
+  </item>
+  <item>
+    <title><![CDATA[MDX Components in Practice]]></title>
+    <link>http://localhost:3000/posts/mdx-components-in-practice</link>
+    <description><![CDATA[Turn Markdown into a component-driven storytelling engine.]]></description>
+    <pubDate>Thu, 08 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/mdx-components-in-practice</guid>
+  </item>
+  <item>
+    <title><![CDATA[SSG Speed Secrets]]></title>
+    <link>http://localhost:3000/posts/ssg-speed-secrets</link>
+    <description><![CDATA[How static generation keeps your blog lightning fast.]]></description>
+    <pubDate>Mon, 05 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/ssg-speed-secrets</guid>
+  </item>
+  <item>
+    <title><![CDATA[Welcome to the Kitchen]]></title>
+    <link>http://localhost:3000/posts/welcome-to-the-kitchen</link>
+    <description><![CDATA[Meet the Recipe Blog platform and learn how MDX powers fast, SEO-ready posts.]]></description>
+    <pubDate>Thu, 01 Feb 2024 00:00:00 GMT</pubDate>
+    <guid>http://localhost:3000/posts/welcome-to-the-kitchen</guid>
+  </item>
+</channel>
+</rss>
